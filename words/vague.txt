@@ -1,0 +1,17 @@
+# Nouns that say too little to be a term by themselves (time, size, effect). They may still be part of a longer
+# term (domain size, greenhouse effect, moist region), but not after a merely judging word (large number).
+time size level rate type state system field function value number part form case
+point line area region zone range period stage step process effect role change difference
+relationship relation pattern structure feature factor property characteristic behavior behaviour condition problem question issue
+way kind sort set group class order term sense view fact idea example instance
+purpose reason need use lack presence absence end start beginning middle top bottom side
+center centre edge north south east west day year month week hour minute second
+today study paper result finding analysis method approach data work research literature review overview
+summary discussion conclusion introduction background aim goal objective focus scope topic subject aspect context
+basis sake means manner extent degree amount quantity total sum majority minority rest remainder
+half quarter third pair couple variety version thing something anything nothing everything someone anyone
+people person reader increase decrease rise drop growth decline reduction enhancement improvement development importance
+significance relevance interest attention emphasis insight understanding knowledge evidence agreement consistency comparison contrast addition
+exception ability capability possibility opportunity tendency occurrence existence appearance table section length width height
+depth strength magnitude contribution dependence run information cause consequence impact influence response implication variation
+event average source sink scale world choice option

@@ -1,0 +1,21 @@
+# Verbs that are not also the name of a thing. Their plain form and their -s form end a term
+# ("convection occurs", "results suggest"); the -ed and -ing forms may still stand inside a term (simulated rainfall).
+accompany achieve acquire adopt affect agree allow alter amplify analyse analyze apply argue arise
+assess assume avoid become begin behave believe belong bring calculate choose cite clarify coincide
+compare comprise compute conclude confirm consider consist constitute contain continue contribute correspond create define
+demonstrate denote depend depict derive describe deserve determine develop differ discuss distinguish employ enable
+encounter enhance ensure establish evaluate examine exceed exist expect explain explore express facilitate fail
+find follow get give govern happen highlight hypothesize identify ignore illustrate imply improve include
+incorporate indicate induce infer inhibit intend introduce investigate involve keep know let make mention
+modify motivate neglect obtain occur omit perform possess postulate predict prefer prevent produce propose
+provide put reduce refer relate remain represent require resemble reveal seek seem simulate suggest
+suppress tend think try understand utilize utilise want lead yield exhibit display extend emerge
+reach serve generate maintain sustain initiate strengthen weaken broaden deepen dampen oppose cancel dominate
+vary appear disappear persist propagate evolve converge diverge aggregate disaggregate organize organise moisten evaporate
+condense precipitate ascend descend subside grow shrink expand absorb emit reflect transmit radiate rotate
+resolve permit reproduce decouple lie originate dissipate intensify accelerate decelerate destabilize stabilize overestimate underestimate
+approximate parameterize parametrize quantify diagnose isolate attribute characterize characterise take help act spread vanish
+suppose move turn eliminate solve substitute satisfy designate simplify add subtract multiply divide equal
+integrate differentiate linearize combine rewrite recall carry feel go leave lose meet say send
+tell undergo overcome emphasize conduct play prove verify justify deduce disprove observe write hold
+select

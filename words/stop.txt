@@ -1,0 +1,38 @@
+# Function words and words that only point at something (figure, section). A term never contains one of these,
+# except "of" inside a term, as in "equation of state".
+a an the this that these those it its itself they them their theirs
+themselves we our ours us i me my mine myself you your yours he
+him his she her hers one ones oneself of in on at by for
+from to with without within into onto over under above below between among amongst
+across through throughout during before after against about around along per via than as
+upon toward towards beyond behind beside besides despite except near off out up down
+away back versus vs and or but nor so yet if while whilst whereas
+although though because since unless until till when where which who whom whose what
+why how whether whenever wherever whatever is are was were be been being am
+do does did done doing have has had having can could may might must
+shall should will would cannot ought not no also only very more most much
+many few fewer less least such same other others another each every all both
+either neither some any none several enough too there here then thus hence therefore
+however moreover furthermore meanwhile otherwise instead indeed overall finally firstly secondly thirdly lastly namely
+nevertheless nonetheless thereby therein thereof hereafter herein whereby wherein ie eg et al etc
+cf viz ca approx fig figs eq eqs sect pp vol ref refs see
+shown show shows showed respectively again further just even still already now well rather
+quite almost nearly often usually typically generally always never sometimes perhaps maybe probably possibly
+approximately roughly mostly mainly largely slightly clearly especially particularly notably merely simply directly indirectly
+using including following according regarding concerning considering assuming depending owing giving taking making showing
+suggesting indicating implying found given taken made known led became began arose chose chosen
+gave took brought kept got thought sought understood seen saw held said meant came
+come goes went gone ve re ll journal university department society union press proceedings
+copyright license licence wiley elsevier springer online library downloaded unauthenticated doi http https www
+com org edu email author authors reviewer reviewers editor manuscript acknowledgment acknowledgments acknowledgement acknowledgements
+received accepted published revised supplementary correspondence isbn issn inc ltd january february march april
+june july august september october november december used like note noted supporting supplemental unlike
+written noting substituting letting plus minus cd rom dvd pdf url html thereafter whereupon
+figure figures panel panels appendix chapter page pages contour contours shading shaded stippling stippled
+hatching hatched colorbar science sciences cd-rom matlab together partly fully highly strongly weakly once
+twice far apart aside ahead various certain own later earlier soon ago felt grew
+grown rose risen fell fallen begun drew drawn drove driven lost met paid ran
+sent stood told wrote lay lain struck broke broken built gotten heard learned learnt
+spent taught wore worn won fed shut sat slept spoke spoken stuck swept threw
+thrown woke withdrew withdrawn underwent undergone overcame arisen vice versa copyrighted reprint reprinted trademark
+trademarks cataloging e-mail fax preface foreword homework quiz

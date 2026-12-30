@@ -1,0 +1,4 @@
+# Words that cannot be the last word of a term.
+kind sort example instance way manner respect regard sense fact idea thing paper literature
+conclusion discussion lot lack need purpose reason importance interest attention account rest majority one
+hand side study data value amount day term

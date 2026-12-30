@@ -1,0 +1,29 @@
+# Describing words that do not show it by their ending. Such a word may begin a term (deep convection) but
+# is never the last word of a term and never a term by itself.
+strong stronger strongest weak weaker weakest large larger largest small smaller smallest big bigger
+great greater greatest high higher highest low lower lowest deep deeper deepest shallow shallower
+wide wider narrow narrower broad broader long longer longest short shorter shortest tall thick
+thicker thin thinner warm warmer warmest cold colder coldest cool cooler hot hotter dry
+drier driest wet wetter moist humid clear cloudy rainy windy sunny stormy foggy snowy
+fast faster fastest slow slower slowest quick rapid early earlier earliest late later latest
+recent new newer newest old older young good better best bad worse worst poor
+rich full empty whole entire single double triple multiple simple complex real ideal true
+false right wrong correct accurate precise exact rough smooth sharp steep flat steady unsteady
+stable unstable robust similar different distinct various diverse common rare unique usual unusual typical
+important significant relevant main major minor key crucial possible impossible likely unlikely able unable
+useful sufficient insufficient due prior subsequent previous upper inner outer mid near far close
+distant remote adjacent nearby free open closed heavy dense sparse dark bright faint pure
+fine coarse dominant prominent apparent evident obvious consistent inconsistent coherent persistent independent abundant absent
+frequent infrequent convergent divergent turbulent ambient buoyant transparent inherent permanent intermittent recurrent efficient inefficient
+prevalent increasing decreasing varying changing growing rising falling moving ranging developing evolving propagating emerging
+prevailing underlying overlying surrounding neighboring neighbouring intervening competing contrasting existing remaining resulting corresponding preceding
+aware capable responsible linear nonlinear polar solar lunar stellar molecular circular angular singular regular
+irregular particular popular nuclear planar modular cellular granular annular rectangular triangular perpendicular secular columnar
+abrupt absolute adequate appropriate complete incomplete concrete discrete diffuse direct indirect explicit implicit extreme
+finite infinite mature moderate obscure opposite proper remote separate severe sole strict subtle uniform
+self non quasi semi pre post sub super multi inter intra anti pseudo co
+meso micro macro counter relative total net gross bulk frozen latent transient equivalent dependent
+incident resultant redundant invariant covariant predominant resonant salient deficient outgoing incoming ongoing forthcoming upcoming
+driven unknown overcast general normal original individual principal professional moral plural oval radical functional
+public classic academic quadratic cubic conic representative alternative collective cooperative imperative additive binary auxiliary
+capillary downstream upstream offshore onshore mean
